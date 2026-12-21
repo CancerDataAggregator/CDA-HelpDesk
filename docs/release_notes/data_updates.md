@@ -7,6 +7,19 @@ status: new
 
 {{ data_available_table() }}
 
+## Available December 21, 2026
+
+<p>CDA December 2026 release notes:</p>
+<ul>
+    <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">Data Release 46.0 - August 10, 2026</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">v8.5.0</a>&nbsp;(extracted 2026-12-11)</li>
+    <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">Data Release 6.6</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">v4.1.0</a>&nbsp;(extracted 2026-12-11)</li>
+    <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v25</a>&nbsp;(extracted 2026-12-14)</li>
+    <li>GC data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">33.0</a>&nbsp;(from most recent dump file provided to us by GC -- received 2026-12-14)</li>
+    <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">[extracted_2026-12-14]</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.3.1.8</a>&nbsp;(extracted 2026-12-14)</li>
+    <li>CTDC data release unknown or unassigned (extracted 2026-12-16)</li>
+</ul>
+
+
 
 ## Available September 23, 2026
 
