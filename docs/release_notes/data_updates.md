@@ -7,6 +7,19 @@ status: new
 
 {{ data_available_table() }}
 
+## Available December 21, 2026
+
+<p>CDA December 2026 release notes:</p>
+<ul>
+    <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">Data Release 46.0 - August 10, 2026</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">v8.5.0</a>&nbsp;(extracted 2026-12-11)</li>
+    <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">Data Release 6.6 - December 10, 2026</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">v4.1.0</a>&nbsp;(extracted 2026-12-11)</li>
+    <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v25 - October 2026</a>&nbsp;(extracted 2026-12-14)</li>
+    <li>GC data release <a href="https://general.datacommons.cancer.gov/#/releases">Data Release 33.0 - December 16, 2026</a>&nbsp;(from most recent dump file provided to us by GC -- received 2026-12-14)</li>
+    <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2026-05-08</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.3.1.8</a>&nbsp;(extracted 2026-12-14)</li>
+    <li>CTDC data release unknown or unassigned (extracted 2026-12-16)</li>
+</ul>
+
+
 
 ## Available September 23, 2026
 
@@ -75,7 +88,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">43.0</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.10</a>&nbsp;(extracted 2025-07-09)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.12</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.27</a>&nbsp;(extracted 2025-07-08)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v21</a>&nbsp;(extracted 2025-07-09)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-06-12)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-06-12)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0.361</a>&nbsp;(extracted 2025-07-09)</li>
 </ul>
 
@@ -87,7 +100,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">43</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.9.1</a>&nbsp;(extracted 2025-06-19)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.11</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.26</a>&nbsp;(extracted 2025-06-19)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v21</a>&nbsp;(extracted 2025-05-20)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-06-12)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-06-12)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0.361</a>&nbsp;(extracted 2025-06-19)</li>
 </ul>
 
@@ -98,7 +111,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">43.0</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.8.5</a>&nbsp;(extracted 2025-05-20)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.10</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.23</a>&nbsp;(extracted 2025-05-20)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v21</a>&nbsp;(extracted 2025-05-20)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-05-14)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">17.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-05-14)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0.361</a>&nbsp;(extracted 2025-05-20)</li>
 </ul>
 
@@ -109,7 +122,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">42.0</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.8.5</a>&nbsp;(extracted 2025-04-22)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.9</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.22</a>&nbsp;(extracted 2025-04-22)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v20</a>&nbsp;(extracted 2025-01-24)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">16.2</a>&nbsp;(from most recent dump file provided to us by CDS -- exported 2025-03-31)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">16.2</a>&nbsp;(from most recent dump file provided to us by CDS -- exported 2025-03-31)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0</a>&nbsp;(extracted 2025-04-23)</li>
 </ul>
 
@@ -120,7 +133,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">42.0</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.7.0</a>&nbsp;(extracted 2025-03-12)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.6</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.19</a>&nbsp;(extracted 2025-03-19)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v20</a>&nbsp;(extracted 2025-01-24)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">16.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-03-13)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">16.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2025-03-13)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0</a>&nbsp;(extracted 2025-03-19)</li>
 </ul>
 
@@ -132,7 +145,7 @@ status: new
     <li>GDC data release <a href="https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/">42.0</a>; API version <a href="https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes">7.7.1</a>&nbsp;(extracted 2025-02-14)</li>
     <li>PDC data release <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm">4.5</a>; API version <a href="https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm">3.0.15</a>&nbsp;(extracted 2025-02-14)</li>
     <li>IDC data release <a href="https://learn.canceridc.dev/data/data-release-notes">v20</a>&nbsp;(extracted 2025-01-24)</li>
-    <li>CDS data release <a href="https://dataservice.datacommons.cancer.gov/#/releases">15.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2024-12-18)</li>
+    <li>CDS data release <a href="https://general.datacommons.cancer.gov/#/releases">15.0</a>&nbsp;(from most recent dump file provided to us by CDS -- received 2024-12-18)</li>
     <li>ICDC data release <a href="https://caninecommons.cancer.gov/#/news">2023-10-16</a>; front-end version <a href="https://github.com/CBIIT/bento-icdc-frontend/releases">4.1.0</a>&nbsp;(extracted 2025-02-14)</li>
 </ul>
 
@@ -147,7 +160,7 @@ status: new
     - GDC data in CDA's December release is thus based on the extracted instance of v41.0 from November, while we adjust our ETL
 - PDC data release [4.4](https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm); API version [3.0.15](https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm) (extracted 2024-12-17)
 - IDC data release [v20](https://learn.canceridc.dev/data/data-release-notes) (extracted 2024-12-17)
-- CDS data release [15.0](https://dataservice.datacommons.cancer.gov/#/releases) (from most recent dump file provided to us by CDS -- received 2024-12-18)
+- CDS data release [15.0](https://general.datacommons.cancer.gov/#/releases) (from most recent dump file provided to us by CDS -- received 2024-12-18)
     - CDS removed tumor_tissue_type from image, resulting in some CDA data loss (tumor/normal annotations)
     - CDA changed our file.data_category field for CDS data to use CDS's genomic_info.library_strategy field instead of earlier file.experimental_strategy_and_data_subtypes
 - ICDC data release [2023-10-16](https://caninecommons.cancer.gov/#/news); front-end version [4.1.0](https://github.com/CBIIT/bento-icdc-frontend/releases) (extracted 2024-12-17)
@@ -159,7 +172,7 @@ status: new
 - GDC data release [41.0](https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/); API version [7.6.1](https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes) (extracted 2024-11-19)
 - PDC data release [4.4](https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm); API version [3.0.12](https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm) (extracted 2024-11-19)
 - IDC data release [v19](https://learn.canceridc.dev/data/data-release-notes) (extracted 2024-11-19)
-- CDS data release [13.0](https://dataservice.datacommons.cancer.gov/#/releases); front-end version [4.3.0](https://github.com/CBIIT/bento-cds-frontend/releases) (from most recent dump file provided to us by CDS -- received 2024-10-31)
+- CDS data release [13.0](https://general.datacommons.cancer.gov/#/releases); front-end version [4.3.0](https://github.com/CBIIT/bento-cds-frontend/releases) (from most recent dump file provided to us by CDS -- received 2024-10-31)
 - ICDC data release [2023-10-16](https://caninecommons.cancer.gov/#/news); front-end version [4.1.0](https://github.com/CBIIT/bento-icdc-frontend/releases) (extracted 2024-11-19)
 
 
@@ -172,7 +185,7 @@ CDA data version 2024-10
 - GDC data release [41.0](https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/); API version [7.4.1](https://docs.gdc.cancer.gov/API/Release_Notes/API_Release_Notes/) (extracted 2024-10-11)
 - PDC data release [4.4](https://pdc-release-notes.s3.amazonaws.com/PDC_Data_Release_Notes.htm); API version [3.0.10](https://pdc-release-notes.s3.amazonaws.com/PDC_Software_Release_Notes.htm) (extracted 2024-10-11)
 - IDC data release [v19](https://learn.canceridc.dev/data/data-release-notes) (extracted 2024-10-11)
-- CDS data release [13.0](https://dataservice.datacommons.cancer.gov/#/releases); front-end version [4.3.0](https://github.com/CBIIT/bento-cds-frontend/releases) (from most recent dump file provided to us by CDS -- received 2024-10-02)
+- CDS data release [13.0](https://general.datacommons.cancer.gov/#/releases); front-end version [4.3.0](https://github.com/CBIIT/bento-cds-frontend/releases) (from most recent dump file provided to us by CDS -- received 2024-10-02)
 - ICDC data release [2023-10-16](https://caninecommons.cancer.gov/#/news); front-end version [4.1.0](https://github.com/CBIIT/bento-icdc-frontend/releases) (extracted 2024-10-21)
 
 
