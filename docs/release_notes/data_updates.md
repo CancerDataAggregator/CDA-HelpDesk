@@ -19,6 +19,11 @@ status: new
     <li>CTDC data release unknown or unassigned (extracted 2026-12-16)</li>
 </ul>
 
+<p><strong>Known issue</strong></p>
+<ul>
+    <li>Some <code>file_type</code> values appear as numeric codes (for example, 2383 or 2332) instead of descriptive names. Searching or filtering on a <code>file_type</code> name may miss files. Until this is fixed, use <code>category</code> or <code>format</code> to narrow file results.</li>
+</ul>
+
 
 
 ## Available September 23, 2026
