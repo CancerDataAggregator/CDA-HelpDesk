@@ -63,7 +63,13 @@ def _update_status_for(src):
     try:
         updated = datetime.strptime(src["extracted"], "%Y-%m-%d").date()
     except (KeyError, ValueError):
-        return "unknown", "Unknown"
+        # Some sources only publish a month (YYYY-MM): show it without a day count.
+        try:
+            month = datetime.strptime(src["extracted"], "%Y-%m").date()
+        except (KeyError, ValueError):
+            return "unknown", "Unknown"
+        recent = (date.today() - month).days <= FRESH_DAYS
+        return ("fresh" if recent else "stale"), f"Source updated {month:%B %Y}"
 
     age_days = (date.today() - updated).days
     if age_days <= FRESH_DAYS:
