@@ -177,25 +177,9 @@ html.dark div.dtsb-searchBuilder input.dtsb-input {
    so it reads as the end of the hero rather than the top of the data table card. */
 .md-typeset .hero {
     text-align: center;
+    max-width: 760px;
     margin: 0 auto 3rem;
     padding: 0 1rem;
-    /* Faint network artwork at the edges; the middle stays clear for the text. */
-    background:
-        url("../images/hero_network_left.svg") left center / auto 90% no-repeat,
-        url("../images/hero_network_right.svg") right center / auto 90% no-repeat;
-}
-
-.md-typeset .hero > * {
-    max-width: 640px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* On narrow screens the artwork would sit behind the text, so drop it. */
-@media (max-width: 1100px) {
-    .md-typeset .hero {
-        background-image: none;
-    }
 }
 
 .md-typeset .hero h1 {
